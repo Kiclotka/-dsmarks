@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dsmarks"
+version="1.0.0"
+displayName="Demon Slayer Marks"
+description='''
+Visual-only Demon Slayer marks. Press V to toggle a mark, B to switch marks, or wear a mark item in the chest slot.
+'''
+
+[[dependencies.dsmarks]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dsmarks]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

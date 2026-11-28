@@ -1,0 +1,11 @@
+{
+  "item.dsmarks.mark_1": "Метка истребителя: Пламя",
+  "item.dsmarks.mark_2": "Метка истребителя: Рука",
+  "item.dsmarks.mark_3": "Метка истребителя: Знак",
+  "key.categories.dsmarks": "Метки истребителя демонов",
+  "key.dsmarks.toggle": "Показать/убрать метку",
+  "key.dsmarks.next": "Следующая метка",
+  "message.dsmarks.on": "Метка: включена",
+  "message.dsmarks.off": "Метка: выключена",
+  "message.dsmarks.selected": "Выбрана метка: %s"
+}

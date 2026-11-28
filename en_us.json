@@ -1,0 +1,11 @@
+{
+  "item.dsmarks.mark_1": "Slayer Mark: Flame",
+  "item.dsmarks.mark_2": "Slayer Mark: Arm",
+  "item.dsmarks.mark_3": "Slayer Mark: Crest",
+  "key.categories.dsmarks": "Demon Slayer Marks",
+  "key.dsmarks.toggle": "Toggle mark",
+  "key.dsmarks.next": "Next mark",
+  "message.dsmarks.on": "Mark: on",
+  "message.dsmarks.off": "Mark: off",
+  "message.dsmarks.selected": "Mark selected: %s"
+}
